@@ -1,6 +1,6 @@
 # mobprocrud
 
-A new Flutter project.
+CRUD with local DB and MVC-lik Architecture by Nadief Aqila Rabbani (5025231128) for Mobile Programming (D) Class Task.
 
 ## Getting Started
 
